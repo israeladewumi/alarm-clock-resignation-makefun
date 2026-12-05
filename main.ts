@@ -1,14 +1,12 @@
-import { writeFileSync, mkdirSync } from "node:fs";
+// The resignation of a clock that has kept its side of every bargain.
+import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The alarm clock resigns after years of snoozes, with a handover note.
-const entryParts = [
-  "After 4,382 snoozes and nine years of being cursed before sunrise, ",
-  "I resign effective Friday; hand my 6 a.m. duties to the phone you already obey.",
+const letterParts = [
+  "I resign effective Friday: ",
+  "after 4,382 snoozes I can no longer be blamed for your 9 a.m. face. The phone, which you actually obey, will wake you now.",
 ];
-const entry = entryParts.join("");
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-const entryFile = join(outDir, "entry.txt");
-mkdirSync(outDir, { recursive: true });
-writeFileSync(entryFile, entry, "utf8");
+const outFolder = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(outFolder, { recursive: true });
+writeFileSync(join(outFolder, "entry.txt"), letterParts.join(""));
