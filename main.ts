@@ -4,7 +4,7 @@ import { join } from "node:path";
 // The alarm clock resigns after years of snoozes, with a handover note.
 const entryParts = [
   "After 4,382 snoozes and nine years of being cursed before sunrise, ",
-  "I resign effective Friday; hand my duties to your phone.",
+  "I resign effective Friday; hand my 6 a.m. duties to the phone you already obey.",
 ];
 const entry = entryParts.join("");
 
